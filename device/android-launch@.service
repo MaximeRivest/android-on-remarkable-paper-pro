@@ -1,0 +1,9 @@
+[Unit]
+Description=Android launch trigger handler
+
+[Service]
+Type=oneshot
+StandardInput=socket
+StandardOutput=socket
+StandardError=journal
+ExecStart=/home/root/waydroid/http-launch.sh

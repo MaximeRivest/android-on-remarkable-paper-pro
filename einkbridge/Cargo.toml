@@ -1,0 +1,26 @@
+[package]
+name = "einkbridge"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Mirror a wlroots compositor (wlr-screencopy) onto the reMarkable Paper Pro e-ink via quill"
+
+[dependencies]
+wayland-client = "0.31"
+wayland-protocols = { version = "0.32", features = ["client"] }
+wayland-protocols-wlr = { version = "0.3", features = ["client"] }
+libc = "0.2"
+signal-hook = "0.3"
+
+[profile.release]
+strip = true
+lto = true
+opt-level = 3
+
+[[bin]]
+name = "einkbridge"
+path = "src/main.rs"
+
+[[bin]]
+name = "dmabuf_probe"
+path = "src/bin/dmabuf_probe.rs"

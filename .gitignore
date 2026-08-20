@@ -1,0 +1,10 @@
+# build artifacts
+target/
+build/
+src.tar.gz
+*.tar.gz
+fitImage
+*.ko
+# SDK / downloaded sources
+src/
+rm-sdk*/

@@ -1,0 +1,8 @@
+{
+  "id": "android",
+  "name": "Android",
+  "version": "0.1.0",
+  "description": "Android 13 (Waydroid) on the e-ink panel, GPU-accelerated. Exit: toggle airplane mode in Android quick settings.",
+  "application": "appload-launch.sh",
+  "qtfb": false
+}

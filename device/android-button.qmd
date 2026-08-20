@@ -1,0 +1,24 @@
+AFFECT /qml/device/view/navigator/Sidebar.qml
+TRAVERSE DeviceKeyboardNavigationHandler > ColumnLayout[#filterColumn]
+LOCATE AFTER IconButton[#settingsButton]
+INSERT {
+IconButton {
+    id: androidLauncher
+    objectName: "androidLauncher"
+    width: parent.width
+    iconSource: "qrc:/ark/icons/grid"
+    title: "Android"
+    font.weight: Font.Medium
+    Layout.preferredHeight: Values.navigatorSidebarItemHeight
+    Layout.preferredWidth: parent.width
+    navigationHandler: root
+    onClicked: {
+        var xhr = new XMLHttpRequest();
+        xhr.open("GET", "http://127.0.0.1:8898/launch");
+        xhr.send();
+        toggle();
+    }
+}
+}
+END TRAVERSE
+END AFFECT
